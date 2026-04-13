@@ -53,7 +53,7 @@ export async function getZoyaResponse(prompt: string, history: { sender: "user" 
     return response.text || "Ugh, fine. I have nothing to say.";
   } catch (error) {
     console.error("Gemini Error:", error);
-    return "Uff, mera dimaag kharab ho gaya hai. Try again later, Ashwani.";
+    return "Uff, mera dimaag kharab ho gaya hai. Try again later, Kavya.";
   }
 }
 

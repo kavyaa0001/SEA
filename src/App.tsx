@@ -266,7 +266,7 @@ export default function App() {
             className="fixed top-4 left-1/2 -translate-x-1/2 z-[60] bg-red-500/20 border border-red-500/50 text-red-300 px-6 py-3 rounded-xl backdrop-blur-md text-sm flex items-center gap-2"
           >
             <MicOff size={16} />
-            Microphone blocked. Allow mic access and retry.
+            Microphone blocked or API Key missing. Please check Vercel environment variables or browser mic access!
             <button onClick={() => setShowPermissionError(false)} className="ml-2 text-red-400 hover:text-red-300">✕</button>
           </motion.div>
         )}
