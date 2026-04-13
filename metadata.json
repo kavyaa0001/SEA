@@ -1,0 +1,7 @@
+{
+  "name": "SEA - AI Voice Assistant",
+  "description": "A sassy, witty, and intelligent Indian female AI voice assistant created by Kavya.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
